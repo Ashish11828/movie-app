@@ -1,3 +1,12 @@
+# Android Movie App Snapshot
+
+## Current repository status
+
+The Gradle settings reference `:app`, but that module is absent. Restore the application module and wrapper JAR before attempting to build.
+
+This documentation review did not run a build or verify the historical deployment links.
+
+## Original project documentation
 
 **Movie App**
 
@@ -67,11 +76,16 @@ The app follows the MVVM (Model-View-ViewModel) architecture pattern:
 **Acknowledgements**
 TMDB API for providing movie data
 
+## Committed files
 
+- `LICENSE`
+- `build.gradle.kts`
+- `gradle.properties`
+- `gradlew`
+- `gradlew.bat`
+- `proguard-rules.pro`
+- `settings.gradle.kts`
 
+## License
 
-
-
-
-
-  
+MIT. See [LICENSE](LICENSE).
